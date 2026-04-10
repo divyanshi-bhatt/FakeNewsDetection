@@ -373,7 +373,7 @@ This project demonstrates understanding of:
 
 ## 👨‍💻 Author
 
-**Divyanshi Anthwal**
+**Divyanshi Bhatt**
 - GitHub: httbps://github.com/divyanshi-bhatt/FakeNewsDetection/edit/master/fakeNewsDetection
 - Project:
 
