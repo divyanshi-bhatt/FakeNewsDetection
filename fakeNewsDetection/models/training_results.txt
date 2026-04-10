@@ -1,0 +1,24 @@
+FAKE NEWS DETECTION - MODEL TRAINING RESULTS
+============================================================
+
+Training Data: 11632 articles
+Train/Test Split: 9305/2327
+
+MODEL PERFORMANCE:
+------------------------------------------------------------
+
+NAIVE_BAYES:
+  Train Accuracy: 0.865
+  Test Accuracy: 0.832
+
+LOGISTIC_REGRESSION:
+  Train Accuracy: 0.938
+  Test Accuracy: 0.898
+
+RANDOM_FOREST:
+  Train Accuracy: 0.956
+  Test Accuracy: 0.871
+
+SVM:
+  Train Accuracy: 0.957
+  Test Accuracy: 0.898
