@@ -373,9 +373,9 @@ This project demonstrates understanding of:
 
 ## 👨‍💻 Author
 
-**Ujjwal Bansal**
-- GitHub: [@Ujjwal-eng](https://github.com/Ujjwal-eng)
-- Project: [Fake News Detection](https://github.com/Ujjwal-eng/fake_news_detection)
+**Divyanshi Anthwal**
+- GitHub: httbps://github.com/divyanshi-bhatt/FakeNewsDetection/edit/master/fakeNewsDetection
+- Project:
 
 ## 📄 License
 
